@@ -64,5 +64,138 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ogfetch is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ogfetch.dev/
+ogfetch is a URL metadata API at ogfetch.dev: send it any URL and get back clean JSON with the page title, description, Open Graph and Twitter card tags, favicon, canonical URL, author, keywords, HTTP status, response time and the detected tech stack. It is built for link previews, URL unfurling, SEO audits and AI agents, which can sign up, get a key, check balances and buy prepaid credit packs (card via Stripe or USDC on Solana) without a human; it also runs a remote MCP server.
+
+**Areas:** Company · URL Metadata · Open Graph · Link Previews · Web Scraping · SEO · AI Agents · MCP
+
+## ogfetch on APIs.io
+
+Everything profiled for ogfetch is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ogfetch-dev/](https://apis.io/providers/ogfetch-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [ogfetch Account API](https://apis.io/apis/ogfetch-dev/ogfetch-dev-account-api/) — The Account API from ogfetch, for account.
+- [ogfetch Checkout API](https://apis.io/apis/ogfetch-dev/ogfetch-dev-checkout-api/) — The Checkout API from ogfetch, for checkout.
+- [ogfetch Fetch API](https://apis.io/apis/ogfetch-dev/ogfetch-dev-fetch-api/) — The Fetch API from ogfetch, for fetch.
+- [ogfetch Pricing API](https://apis.io/apis/ogfetch-dev/ogfetch-dev-pricing-api/) — The Pricing API from ogfetch, for pricing.
+- [ogfetch Signup API](https://apis.io/apis/ogfetch-dev/ogfetch-dev-signup-api/) — The Signup API from ogfetch, for signup.
+- [ogfetch Top Up API](https://apis.io/apis/ogfetch-dev/ogfetch-dev-top-up-api/) — The Top Up API from ogfetch, for top up.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ogfetch Agentic Access](https://apis.io/agentic-access/ogfetch-dev/ogfetch-dev-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [Metadata](https://apis.io/schemas/ogfetch-dev/ogfetch-dev-metadata/)
+- [Plan](https://apis.io/schemas/ogfetch-dev/ogfetch-dev-plan/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ogfetch Dev Context](https://apis.io/jsonld/ogfetch-dev/ogfetch-dev-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ogfetch Openapi Overlay](https://apis.io/overlays/ogfetch-dev/ogfetch-dev-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ogfetch API Rules](https://apis.io/rules/ogfetch-dev/ogfetch-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ogfetch Authentication](https://apis.io/security/ogfetch-dev/ogfetch-dev-authentication/)
+- [ogfetch Domain Security](https://apis.io/security/ogfetch-dev/ogfetch-dev-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ogfetch Plans Pricing](https://apis.io/plans/ogfetch-dev/ogfetch-dev-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [ogfetch Rate Limits](https://apis.io/rate-limits/ogfetch-dev/ogfetch-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ogfetch.dev/)
+- [Documentation](https://ogfetch.dev/docs/)
+- [Pricing](https://ogfetch.dev/#pricing)
+- [Sign up](https://ogfetch.dev/login/)
+
+## API Evangelist rating
+
+**Kin Score 52.1** — developing · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 61.7 |
+| Contract quality | 56.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 36.3 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 52.1 |
+
+**Agent readiness 40.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ogfetch-dev/](https://apis.io/providers/ogfetch-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ogfetch: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ogfetch-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
